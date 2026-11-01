@@ -1,0 +1,6 @@
+{
+  "name": "Instinct Ink Identity - Google Analytics & Tag Suite",
+  "description": "Live Google Analytics 4 & Google Tag Manager audit, diagnostic runner, and fix tool for instinctinkidentity.com with automated Gmail reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
